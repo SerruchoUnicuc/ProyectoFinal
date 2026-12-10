@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Vamos a jugar!</title>
+    <link rel="shortcut icon" href="../Images/Icono.png" type="image/png">
+    <link rel="stylesheet" href="../CSS/Style.css">
+    <script src="../JS/script.js" defer></script>
+</head>
+<body>
+    <header class="encabezado">Juego de Azar</header>
+    <main>
+        <section class="juego">
+            <h1>Encuentra el número</h1>
+            <p class="instruccion">La máquina ya eligió un número entre 1 y 100. ¿Puedes adivinarlo?</p>
+
+            <div class="estadisticas">
+                <div><span class="dato" id="puntuacion">100</span><span class="etiqueta">Puntos</span></div>
+                <div><span class="dato" id="intentos">0</span><span class="etiqueta">Intentos</span></div>
+                <div><span class="dato" id="pistas">0</span><span class="etiqueta">Pistas extra</span></div>
+            </div>
+
+            <div class="zona-adivinanza">
+                <label for="numeroUsuario">Escribe tu número:</label>
+                <div class="entrada">
+                    <input type="number" id="numeroUsuario" min="1" max="100" placeholder=" 1 al 100">
+                    <button id="btnAdivinar">Adivinar</button>
+                </div>
+                <p id="mensaje" class="mensaje" aria-live="polite">¡Tu primera pista está lista!</p>
+            </div>
+
+            <div class="panel-pistas">
+                <h2>Pistas</h2>
+                <ul id="listaPistas">
+                    <li id="pistaInicial"></li>
+                </ul>
+                <button id="btnPista" class="boton-secundario">Solicitar otra pista (-10 puntos)</button>
+            </div>
+
+            <button id="btnReiniciar" class="boton-reiniciar" hidden>Jugar de nuevo</button>
+            <a class="volver" href="index.html">Volver al inicio</a>
+        </section>
+    </main>
+</body>
+</html>
